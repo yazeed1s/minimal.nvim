@@ -1,0 +1,30 @@
+{
+  "name": "Minimal",
+  "appearance": "dark",
+  "canvas": "#191B20",
+  "accent": "#7EB7E6",
+  "colors": {
+    "text": "#DFE0EA",
+    "textMuted": "#6E7380",
+    "placeholder": "#4D5264",
+    "iconMuted": "#555B6C",
+    "border": "#272932",
+    "surfaceRaised": "#1E2026",
+    "sidebar": "#16181D",
+    "sidebarForeground": "#CFD0D7",
+    "sidebarMutedForeground": "#6E7380",
+    "sidebarRowHover": "#1E2026",
+    "sidebarRowSelected": "#272932",
+    "sidebarBorder": "#21252D",
+    "codeBackground": "#16181D",
+    "codeForeground": "#DFE0EA",
+    "searchMatchBackground": "#E9D26C",
+    "searchMatchForeground": "#191B20",
+    "error": "#D95555",
+    "warning": "#E39A65",
+    "terminalBackground": "#191B20",
+    "terminalForeground": "#DFE0EA",
+    "terminalCursor": "#DFE0EA",
+    "terminalSelection": "#272932"
+  }
+}
