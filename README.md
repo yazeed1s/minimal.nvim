@@ -117,6 +117,9 @@ colorscheme minimal-base16
 ## 👇 For terminal use:
 Color configs for [Kitty](https://sw.kovidgoyal.net/kitty/conf.html?highlight=include) and [Alacritty](https://github.com/alacritty/alacritty) can be found in [terminal](terminal). If you want to use them, pleas refer to their respective documentation and do changes to your `.config/` accordingly 
 
+## 👇 For T3 Code:
+Themes for [T3 Code](https://github.com/pingdotgg/t3code) are in [t3code](t3code). Open Settings → Appearance → Add a theme, then import `minimal.json` or `minimal16.json` (or paste its contents into Theme JSON).
+
 ## ✅ TODO: 
 - [x] Add color support for [neo-tree](https://github.com/nvim-neo-tree/neo-tree.nvim)
 - [x] Add color support for [startify](https://github.com/mhinz/vim-startify)
